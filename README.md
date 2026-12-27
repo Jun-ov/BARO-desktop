@@ -5,7 +5,7 @@ A minimal focus timer for your desktop. Focus on your own, or against a friend.
 This repository holds the downloads of the desktop app. More about BARO at [baro.stream](https://baro.stream).
 
 > [!NOTE]
-> BARO is in beta. You need a free account (sign in with Google). It is free during the beta; some features may cost money later.
+> BARO is in beta. You need a free account (sign in with Google). Places are limited for now; when they are full, you can join a waitlist. BARO is free during the beta; some features may cost money later.
 
 ## Download
 
@@ -15,6 +15,8 @@ This repository holds the downloads of the desktop app. More about BARO at [baro
 | **Windows** | [BARO-windows.exe](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-windows.exe) | 64-bit (x64), Windows 10 or later |
 | **Linux** | [BARO-linux.deb](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-linux.deb) | 64-bit (x64), Ubuntu or Debian |
 | **Linux, other** | [BARO-linux.AppImage](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-linux.AppImage) | 64-bit (x64) |
+
+The Windows and Linux versions are new and have been tried on few computers. If something doesn't work, please [open an issue](https://github.com/Jun-ov/BARO-desktop/issues).
 
 All versions are under [Releases](https://github.com/Jun-ov/BARO-desktop/releases).
 
@@ -46,7 +48,7 @@ BARO tells you when a new version is out. Download it, quit BARO, and install it
 
 ## Your data
 
-Sessions, goals and to-dos are kept on BARO's server, so that your friends and your other devices see them. The [privacy page](https://baro.baro-focus.workers.dev/privacy) says what is kept and who sees it.
+Sessions, goals and to-dos are kept on BARO's server, so that your friends and your other devices see them. The [privacy page](https://baro.stream/privacy) says what is kept and who sees it.
 
 ## License
 
