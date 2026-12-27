@@ -16,7 +16,7 @@ This repository holds the downloads of the desktop app. More about BARO at [baro
 | **Linux** | [BARO-linux.deb](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-linux.deb) | 64-bit (x64), Ubuntu or Debian |
 | **Linux, other** | [BARO-linux.AppImage](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-linux.AppImage) | 64-bit (x64) |
 
-The Windows and Linux versions are new and have been tried on few computers. If something doesn't work, please [open an issue](https://github.com/Jun-ov/BARO-desktop/issues).
+The Windows and Linux versions are early versions that still need testing on real computers. If something doesn't work, please [open an issue](https://github.com/Jun-ov/BARO-desktop/issues).
 
 All versions are under [Releases](https://github.com/Jun-ov/BARO-desktop/releases).
 
