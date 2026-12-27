@@ -12,16 +12,33 @@ This repository holds the downloads of the desktop app. More about BARO at [baro
 | | File | Needs |
 |---|---|---|
 | **Mac** | [BARO-mac.dmg](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-mac.dmg) | Apple silicon, macOS 13 or later |
+| **Windows** | [BARO-windows.exe](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-windows.exe) | 64-bit (x64), Windows 10 or later |
+| **Linux** | [BARO-linux.deb](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-linux.deb) | 64-bit (x64), Ubuntu or Debian |
+| **Linux, other** | [BARO-linux.AppImage](https://github.com/Jun-ov/BARO-desktop/releases/latest/download/BARO-linux.AppImage) | 64-bit (x64) |
 
 All versions are under [Releases](https://github.com/Jun-ov/BARO-desktop/releases).
 
 ## Open it for the first time
+
+### Mac
 
 BARO is not signed by Apple, so your Mac asks once.
 
 1. Open the file and drag BARO to Applications.
 2. Open BARO from Applications. When macOS says it was not opened, choose **Done**.
 3. In **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**.
+
+### Windows
+
+BARO is not signed, so Windows may warn you.
+
+1. Open the file. If Windows says it protected your PC, choose **More info**, then **Run anyway**.
+2. If Smart App Control blocks it, BARO can't be installed on that PC for now. Use BARO in your browser, from [baro.stream](https://baro.stream).
+
+### Linux
+
+- **Ubuntu or Debian:** open the .deb file and install it, or run `sudo apt install ./BARO-linux.deb` in the folder you downloaded it to.
+- **Other distributions:** make the AppImage executable (`chmod +x BARO-linux.AppImage`) and open it. It may need `libfuse2`. On Ubuntu 24.04 or later, take the .deb file: the AppImage may not open there.
 
 ## Update
 
